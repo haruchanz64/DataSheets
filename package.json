@@ -1,0 +1,34 @@
+{
+  "name": "com.haruchanz64.scriptable-data-toolkit",
+  "version": "1.0.0",
+  "displayName": "ScriptableDataToolkit",
+  "description": "Unified Unity 6 Editor toolkit for importing CSV/TSV/XLSX spreadsheets into ScriptableObjects, batch-creating, cloning, bulk-editing, batch-renaming, generating C# SO classes, and round-trip exporting ScriptableObjects back to CSV.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "unity",
+    "scriptableobject",
+    "csv",
+    "tsv",
+    "xlsx",
+    "excel",
+    "spreadsheet",
+    "batch",
+    "bulk-edit",
+    "rename",
+    "data",
+    "editor-tool"
+  ],
+  "author": {
+    "name": "haruchanz64",
+    "url": "https://haruchanz64.github.io"
+  },
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "Basic Data Workflow",
+      "description": "Sample ItemData ScriptableObject with spreadsheet attributes alongside example Items.csv and Items.xlsx files.",
+      "path": "Samples~/BasicDataWorkflow"
+    }
+  ]
+}
