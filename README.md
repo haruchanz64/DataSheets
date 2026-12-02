@@ -1,6 +1,6 @@
 # ScriptableDataToolkit
 
-Unified **Unity 6 (`6000.0+`)** zero-dependency Editor toolkit for end-to-end `ScriptableObject` data workflows — combining spreadsheet importing (`.csv`, `.tsv`, `.xlsx`), batch creation, cloning, bulk editing, batch renaming, C# class generation, and **SO-to-CSV round-trip export** in one modern UI Toolkit Data Workbench.
+Unity 6 (`6000.0+`) zero-dependency Editor toolkit for `ScriptableObject` data workflows, combining spreadsheet importing (`.csv`, `.tsv`, `.xlsx`), batch creation, cloning, bulk editing, batch renaming, C# class generation, and SO-to-CSV round-trip export in a UI Toolkit Data Workbench.
 
 ## Features
 
@@ -21,7 +21,7 @@ Unified **Unity 6 (`6000.0+`)** zero-dependency Editor toolkit for end-to-end `S
   - **Export Loaded to CSV...**: Export any folder or loaded set of `ScriptableObject` assets to clean RFC 4180 CSV respecting `[SpreadsheetColumn]`, `[SpreadsheetId]`, and `[SpreadsheetIgnore]` for non-destructive round-tripping.
 - **Class Generator**
   - Infer C# field types directly from loaded spreadsheets and generate ready-to-use `ScriptableObject` (and optional container database) `.cs` files.
-- **Seamless Tab Handoffs**
+- **Tab Handoffs**
   - Jump straight from Spreadsheet Import or Batch Create into Bulk Edit & Rename, or open an exported CSV directly in Spreadsheet Import.
 
 ## Quick Start
@@ -31,4 +31,4 @@ Unified **Unity 6 (`6000.0+`)** zero-dependency Editor toolkit for end-to-end `S
 
 ## License
 
-MIT License — see [LICENSE.md](LICENSE.md).
+[MIT](LICENSE.md)
