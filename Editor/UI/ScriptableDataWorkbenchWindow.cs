@@ -106,7 +106,7 @@ namespace Haru.DataSheets.Editor.UI
         /// <summary>
         /// Opens or focuses the Haru.DataSheets Data Workbench editor window.
         /// </summary>
-        [MenuItem("Tools/Haru/Assets/DataSheets/Data Workbench", false, 154)]
+        [MenuItem("Tools/DataSheets/Data Workbench", false, 154)]
         public static void ShowWindow()
         {
             var window = GetWindow<ScriptableDataWorkbenchWindow>("ScriptableDataToolkit");
@@ -117,7 +117,7 @@ namespace Haru.DataSheets.Editor.UI
         /// <summary>
         /// Discovers and executes every <see cref="SpreadsheetImportProfile"/> asset in the project, then displays a summary dialog.
         /// </summary>
-        [MenuItem("Tools/Haru/Assets/DataSheets/Re-import All Profiles", false, 155)]
+        [MenuItem("Tools/DataSheets/Re-import All Profiles", false, 155)]
         public static void ReimportAllProfiles()
         {
             List<SpreadsheetImportProfile> profiles = SpreadsheetImportProfile.FindAllProfiles();
@@ -146,7 +146,7 @@ namespace Haru.DataSheets.Editor.UI
         /// <summary>
         /// Project context menu action opening the Data Workbench preloaded with a spreadsheet, ScriptableObject script, or import profile.
         /// </summary>
-        [MenuItem("Assets/ScriptableDataToolkit/Open in Data Workbench...", false, 1200)]
+        [MenuItem("Assets/DataSheets/Open in Data Workbench...", false, 1200)]
         private static void OpenFromSelectedAsset()
         {
             UnityEngine.Object selected = Selection.activeObject;
@@ -182,7 +182,7 @@ namespace Haru.DataSheets.Editor.UI
         /// <summary>
         /// Enables the Project context menu item for <c>.csv</c>, <c>.tsv</c>, <c>.xlsx</c>, concrete <see cref="ScriptableObject"/> <see cref="MonoScript"/>s, and <see cref="SpreadsheetImportProfile"/> assets.
         /// </summary>
-        [MenuItem("Assets/ScriptableDataToolkit/Open in Data Workbench...", true)]
+        [MenuItem("Assets/DataSheets/Open in Data Workbench...", true)]
         private static bool ValidateOpenFromSelectedAsset()
         {
             UnityEngine.Object selected = Selection.activeObject;

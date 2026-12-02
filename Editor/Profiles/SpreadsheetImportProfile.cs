@@ -11,7 +11,7 @@ namespace Haru.DataSheets.Editor.Profiles
     /// <summary>
     /// Reusable <see cref="ScriptableObject"/> asset storing a complete spreadsheet import configuration (source file, parse options, target type, output mode, and column mappings).
     /// </summary>
-    [CreateAssetMenu(fileName = "SpreadsheetImportProfile", menuName = "Haru/DataSheets/Spreadsheet Import Profile")]
+    [CreateAssetMenu(fileName = "SpreadsheetImportProfile", menuName = "DataSheets/Spreadsheet Import Profile")]
     public sealed class SpreadsheetImportProfile : ScriptableObject
     {
         /// <summary>
