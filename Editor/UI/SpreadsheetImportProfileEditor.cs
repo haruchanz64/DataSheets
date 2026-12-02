@@ -1,9 +1,9 @@
-using ScriptableDataToolkit.Editor.Generation;
-using ScriptableDataToolkit.Editor.Profiles;
+using Haru.DataSheets.Editor.Generation;
+using Haru.DataSheets.Editor.Profiles;
 using UnityEditor;
 using UnityEngine;
 
-namespace ScriptableDataToolkit.Editor.UI
+namespace Haru.DataSheets.Editor.UI
 {
     /// <summary>
     /// Custom Inspector for <see cref="SpreadsheetImportProfile"/> adding one-click import execution, Data Workbench launch, and inline summary reporting.
@@ -28,7 +28,7 @@ namespace ScriptableDataToolkit.Editor.UI
                 if (GUILayout.Button("Import Now", GUILayout.Height(28f)))
                 {
                     _lastReport = profile.ExecuteImport();
-                    Debug.Log($"[ScriptableDataToolkit] Profile '{profile.name}': {_lastReport.GetSummaryLine()}");
+                    Debug.Log($"[Haru.DataSheets] Profile '{profile.name}': {_lastReport.GetSummaryLine()}");
                 }
 
                 if (GUILayout.Button("Open in Data Workbench", GUILayout.Height(28f)))

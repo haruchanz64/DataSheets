@@ -1,4 +1,4 @@
-# ScriptableDataToolkit
+# Haru.DataSheets
 
 Zero-dependency Unity Editor toolkit for `ScriptableObject` data workflows, combining spreadsheet importing (`.csv`, `.tsv`, `.xlsx`), batch creation, cloning, bulk editing, batch renaming, C# class generation, and SO-to-CSV round-trip export in a UI Toolkit Data Workbench.
 
@@ -26,7 +26,7 @@ Zero-dependency Unity Editor toolkit for `ScriptableObject` data workflows, comb
 
 ## Quick Start
 
-1. Open the workbench via **Tools > HaruChanZ64 > Assets > ScriptableDataToolkit > Data Workbench** (or right-click any `.csv`, `.tsv`, `.xlsx`, `ScriptableObject` `.cs` script, or `SpreadsheetImportProfile` in Project and choose **ScriptableDataToolkit > Open in Data Workbench...**).
+1. Open the workbench via **Tools > Haru > Assets > DataSheets > Data Workbench** (or right-click any `.csv`, `.tsv`, `.xlsx`, `ScriptableObject` `.cs` script, or `SpreadsheetImportProfile` in Project and choose **Haru.DataSheets > Open in Data Workbench...**).
 2. Import the **Basic Data Workflow** sample from Unity Package Manager (`Samples~/BasicDataWorkflow`) for a ready-to-use `ItemData` class plus `Items.csv` and `Items.xlsx`.
 
 ## License

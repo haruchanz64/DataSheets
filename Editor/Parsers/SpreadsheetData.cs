@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace ScriptableDataToolkit.Editor.Parsers
+namespace Haru.DataSheets.Editor.Parsers
 {
     /// <summary>
     /// Configurable options controlling delimiter detection, header/type-hint row selection, trimming, and comment filtering.

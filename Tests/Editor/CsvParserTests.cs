@@ -1,7 +1,7 @@
-using ScriptableDataToolkit.Editor.Parsers;
+using Haru.DataSheets.Editor.Parsers;
 using NUnit.Framework;
 
-namespace ScriptableDataToolkit.Tests
+namespace Haru.DataSheets.Tests
 {
     public sealed class CsvParserTests
     {

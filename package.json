@@ -1,8 +1,8 @@
 {
-  "name": "com.haruchanz64.scriptable-data-toolkit",
+  "name": "com.haruchanz64.datasheets",
   "version": "1.0.0",
-  "displayName": "ScriptableDataToolkit",
-  "description": "Unified Unity Editor toolkit for importing CSV/TSV/XLSX spreadsheets into ScriptableObjects, batch-creating, cloning, bulk-editing, batch-renaming, generating C# SO classes, and round-trip exporting ScriptableObjects back to CSV.",
+  "displayName": "Haru DataSheets",
+  "description": "Unity Editor UI Toolkit tool for importing CSV/TSV/XLSX spreadsheets into ScriptableObjects, batch creation, bulk editing, C# class generation, and CSV round-trip export.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
@@ -26,8 +26,8 @@
   "dependencies": {},
   "samples": [
     {
-      "displayName": "Basic Data Workflow",
-      "description": "Sample ItemData ScriptableObject with spreadsheet attributes alongside example Items.csv and Items.xlsx files.",
+      "displayName": "Haru DataSheets",
+      "description": "Unity Editor UI Toolkit tool for importing CSV/TSV/XLSX spreadsheets into ScriptableObjects, batch creation, bulk editing, C# class generation, and CSV round-trip export.",
       "path": "Samples~/BasicDataWorkflow"
     }
   ]

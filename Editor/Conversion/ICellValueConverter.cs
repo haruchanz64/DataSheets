@@ -1,7 +1,7 @@
 using System;
 using System.Globalization;
 
-namespace ScriptableDataToolkit.Editor.Conversion
+namespace Haru.DataSheets.Editor.Conversion
 {
     /// <summary>
     /// Shared settings passed into built-in and custom cell value converters during import.

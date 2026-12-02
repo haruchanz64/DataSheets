@@ -2,10 +2,10 @@ using System.Collections.Generic;
 using System.IO;
 using System.IO.Compression;
 using System.Text;
-using ScriptableDataToolkit.Editor.Parsers;
+using Haru.DataSheets.Editor.Parsers;
 using NUnit.Framework;
 
-namespace ScriptableDataToolkit.Tests
+namespace Haru.DataSheets.Tests
 {
     public sealed class XlsxParserTests
     {

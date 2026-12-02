@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace ScriptableDataToolkit.Tests
+namespace Haru.DataSheets.Tests
 {
     public sealed class BatchToolTestAsset : ScriptableObject
     {

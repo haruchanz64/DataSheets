@@ -1,17 +1,17 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using ScriptableDataToolkit.Editor.Generation;
-using ScriptableDataToolkit.Editor.Parsers;
+using Haru.DataSheets.Editor.Generation;
+using Haru.DataSheets.Editor.Parsers;
 using UnityEditor;
 using UnityEngine;
 
-namespace ScriptableDataToolkit.Editor.Profiles
+namespace Haru.DataSheets.Editor.Profiles
 {
     /// <summary>
     /// Reusable <see cref="ScriptableObject"/> asset storing a complete spreadsheet import configuration (source file, parse options, target type, output mode, and column mappings).
     /// </summary>
-    [CreateAssetMenu(fileName = "SpreadsheetImportProfile", menuName = "ScriptableDataToolkit/Spreadsheet Import Profile")]
+    [CreateAssetMenu(fileName = "SpreadsheetImportProfile", menuName = "Haru/DataSheets/Spreadsheet Import Profile")]
     public sealed class SpreadsheetImportProfile : ScriptableObject
     {
         /// <summary>

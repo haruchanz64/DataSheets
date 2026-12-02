@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 
-namespace ScriptableDataToolkit.Editor.Parsers
+namespace Haru.DataSheets.Editor.Parsers
 {
     /// <summary>
     /// Unified entry point for loading <c>.csv</c>, <c>.tsv</c>, and <c>.xlsx</c> files into <see cref="SpreadsheetWorkbook"/> and <see cref="SpreadsheetSheet"/> instances.

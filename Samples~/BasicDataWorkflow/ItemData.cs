@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using ScriptableDataToolkit.Attributes;
+using Haru.DataSheets.Attributes;
 using UnityEngine;
 
-namespace ScriptableDataToolkit.Samples
+namespace Haru.DataSheets.Samples
 {
     /// <summary>
     /// Sample item rarity tiers demonstrating case-insensitive enum conversion from spreadsheet cells.
@@ -25,7 +25,7 @@ namespace ScriptableDataToolkit.Samples
     /// Sample <see cref="ScriptableObject"/> demonstrating attribute mapping, batch creation, bulk editing,
     /// spreadsheet import (<c>Items.csv</c> / <c>Items.xlsx</c>), and round-trip CSV export.
     /// </summary>
-    [CreateAssetMenu(fileName = "ItemData", menuName = "ScriptableDataToolkit/Samples/Item Data")]
+    [CreateAssetMenu(fileName = "ItemData", menuName = "Haru/DataSheets/Samples/Item Data")]
     public class ItemData : ScriptableObject
     {
         /// <summary>Unique item identifier used as the generated asset filename.</summary>

@@ -1,12 +1,8 @@
 {
-  "name": "ScriptableDataToolkit.Editor",
-  "rootNamespace": "ScriptableDataToolkit.Editor",
-  "references": [
-    "ScriptableDataToolkit.Runtime"
-  ],
-  "includePlatforms": [
-    "Editor"
-  ],
+  "name": "Haru.DataSheets.Runtime",
+  "rootNamespace": "Haru.DataSheets.Runtime",
+  "references": [],
+  "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,

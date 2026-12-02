@@ -1,11 +1,11 @@
 {
-  "name": "ScriptableDataToolkit.Editor.Tests",
-  "rootNamespace": "ScriptableDataToolkit.Tests",
+  "name": "Haru.DataSheets.Editor.Tests",
+  "rootNamespace": "Haru.DataSheets.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "ScriptableDataToolkit.Runtime",
-    "ScriptableDataToolkit.Editor"
+    "Haru.DataSheets.Runtime",
+    "Haru.DataSheets.Editor"
   ],
   "includePlatforms": [
     "Editor"

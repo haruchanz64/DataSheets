@@ -1,17 +1,17 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using ScriptableDataToolkit.Editor.Batch;
-using ScriptableDataToolkit.Editor.Export;
-using ScriptableDataToolkit.Editor.Generation;
-using ScriptableDataToolkit.Editor.Parsers;
-using ScriptableDataToolkit.Editor.Profiles;
+using Haru.DataSheets.Editor.Batch;
+using Haru.DataSheets.Editor.Export;
+using Haru.DataSheets.Editor.Generation;
+using Haru.DataSheets.Editor.Parsers;
+using Haru.DataSheets.Editor.Profiles;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace ScriptableDataToolkit.Editor.UI
+namespace Haru.DataSheets.Editor.UI
 {
     /// <summary>
     /// Unified Unity 6 UI Toolkit workbench for Spreadsheet Import, Batch Creation, Bulk Edit &amp; Rename,
@@ -104,9 +104,9 @@ namespace ScriptableDataToolkit.Editor.UI
         private List<GeneratedFieldSpec> _genFields = new List<GeneratedFieldSpec>();
 
         /// <summary>
-        /// Opens or focuses the ScriptableDataToolkit Data Workbench editor window.
+        /// Opens or focuses the Haru.DataSheets Data Workbench editor window.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Assets/ScriptableDataToolkit/Data Workbench", false, 154)]
+        [MenuItem("Tools/Haru/Assets/DataSheets/Data Workbench", false, 154)]
         public static void ShowWindow()
         {
             var window = GetWindow<ScriptableDataWorkbenchWindow>("ScriptableDataToolkit");
@@ -117,7 +117,7 @@ namespace ScriptableDataToolkit.Editor.UI
         /// <summary>
         /// Discovers and executes every <see cref="SpreadsheetImportProfile"/> asset in the project, then displays a summary dialog.
         /// </summary>
-        [MenuItem("Tools/HaruChanZ64/Assets/ScriptableDataToolkit/Re-import All Profiles", false, 155)]
+        [MenuItem("Tools/Haru/Assets/DataSheets/Re-import All Profiles", false, 155)]
         public static void ReimportAllProfiles()
         {
             List<SpreadsheetImportProfile> profiles = SpreadsheetImportProfile.FindAllProfiles();
@@ -134,7 +134,7 @@ namespace ScriptableDataToolkit.Editor.UI
                 totalCreated += report.CreatedCount;
                 totalUpdated += report.UpdatedCount;
                 totalErrors += report.ErrorCount;
-                Debug.Log($"[ScriptableDataToolkit] Profile '{profile.name}': {report.GetSummaryLine()}");
+                Debug.Log($"[Haru.DataSheets] Profile '{profile.name}': {report.GetSummaryLine()}");
             }
 
             EditorUtility.DisplayDialog(
@@ -232,7 +232,7 @@ namespace ScriptableDataToolkit.Editor.UI
             // Header
             var header = new VisualElement();
             header.AddToClassList("sdt-header");
-            var title = new Label("ScriptableDataToolkit — Data Workbench");
+            var title = new Label("Haru.DataSheets — Data Workbench");
             title.AddToClassList("sdt-title");
             header.Add(title);
 
@@ -1615,7 +1615,7 @@ namespace ScriptableDataToolkit.Editor.UI
             {
                 BulkSaveResult result = ScriptableBatchOperations.ApplyChangesToExistingAssets(_loadedItems);
                 SetStatus($"Saved {result.SavedCount} asset(s), renamed {result.RenamedCount} asset(s).");
-                Debug.Log($"[ScriptableDataToolkit] Saved {result.SavedCount} asset(s), renamed {result.RenamedCount} asset(s).");
+                Debug.Log($"[Haru.DataSheets] Saved {result.SavedCount} asset(s), renamed {result.RenamedCount} asset(s).");
                 RenderLoadedList();
             }) { text = $"Save & Rename All ({_loadedItems.Count})" };
             saveBtn.AddToClassList("sdt-primary-btn");
@@ -2118,7 +2118,7 @@ namespace ScriptableDataToolkit.Editor.UI
             _lastImportedFolder = ScriptableObjectGenerator.NormalizeUnityFolder(_importOutputFolder);
 
             SetStatus($"Import complete — {_lastReport.GetSummaryLine()}");
-            Debug.Log($"[ScriptableDataToolkit] Import finished — {_lastReport.GetSummaryLine()}");
+            Debug.Log($"[Haru.DataSheets] Import finished — {_lastReport.GetSummaryLine()}");
             SelectTab(TabSpreadsheetImport);
         }
 
@@ -2294,7 +2294,7 @@ namespace ScriptableDataToolkit.Editor.UI
 
         private void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.scriptable-data-toolkit/Editor/UI/ScriptableDataWorkbenchStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.datasheets/Editor/UI/ScriptableDataWorkbenchStyles.uss";
             StyleSheet sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
 
             if (sheet == null)

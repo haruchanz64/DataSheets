@@ -1,6 +1,6 @@
 using System;
 
-namespace ScriptableDataToolkit.Attributes
+namespace Haru.DataSheets.Attributes
 {
     /// <summary>
     /// Maps a serialized ScriptableObject field to a specific spreadsheet column header name.

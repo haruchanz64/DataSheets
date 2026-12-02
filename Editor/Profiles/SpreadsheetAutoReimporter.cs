@@ -1,12 +1,12 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using ScriptableDataToolkit.Editor.Generation;
-using ScriptableDataToolkit.Editor.Parsers;
+using Haru.DataSheets.Editor.Generation;
+using Haru.DataSheets.Editor.Parsers;
 using UnityEditor;
 using UnityEngine;
 
-namespace ScriptableDataToolkit.Editor.Profiles
+namespace Haru.DataSheets.Editor.Profiles
 {
     /// <summary>
     /// Unity <see cref="AssetPostprocessor"/> that watches imported <c>.csv</c>, <c>.tsv</c>, and <c>.xlsx</c> project assets and re-runs matching <see cref="SpreadsheetImportProfile"/> assets whose <see cref="SpreadsheetImportProfile.autoReimportOnChange"/> flag is enabled.
@@ -64,7 +64,7 @@ namespace ScriptableDataToolkit.Editor.Profiles
                             continue;
 
                         ImportReport report = profile.ExecuteImport();
-                        Debug.Log($"[ScriptableDataToolkit] Auto-reimported profile '{profile.name}': {report.GetSummaryLine()}");
+                        Debug.Log($"[Haru.DataSheets] Auto-reimported profile '{profile.name}': {report.GetSummaryLine()}");
                     }
                 }
                 finally

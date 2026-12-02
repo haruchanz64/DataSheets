@@ -5,7 +5,7 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace ScriptableDataToolkit.Editor.Batch
+namespace Haru.DataSheets.Editor.Batch
 {
     /// <summary>
     /// Summary counts returned by <see cref="ScriptableBatchOperations.ApplyChangesToExistingAssets"/>.
@@ -226,7 +226,7 @@ namespace ScriptableDataToolkit.Editor.Batch
                     }
                     else
                     {
-                        Debug.LogWarning($"[ScriptableDataToolkit] Could not rename '{currentPath}' to '{desiredName}': {error}");
+                        Debug.LogWarning($"[Haru.DataSheets] Could not rename '{currentPath}' to '{desiredName}': {error}");
                     }
                 }
             }

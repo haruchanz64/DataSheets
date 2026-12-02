@@ -4,13 +4,13 @@ using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using System.Text;
-using ScriptableDataToolkit.Editor.Batch;
-using ScriptableDataToolkit.Editor.Conversion;
-using ScriptableDataToolkit.Editor.Parsers;
+using Haru.DataSheets.Editor.Batch;
+using Haru.DataSheets.Editor.Conversion;
+using Haru.DataSheets.Editor.Parsers;
 using UnityEditor;
 using UnityEngine;
 
-namespace ScriptableDataToolkit.Editor.Generation
+namespace Haru.DataSheets.Editor.Generation
 {
     /// <summary>
     /// Controls whether spreadsheet rows are exported as individual assets or into a single container asset.

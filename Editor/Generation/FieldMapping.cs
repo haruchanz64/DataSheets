@@ -2,11 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using System.Text;
-using ScriptableDataToolkit.Attributes;
+using Haru.DataSheets.Attributes;
 using UnityEditor;
 using UnityEngine;
 
-namespace ScriptableDataToolkit.Editor.Generation
+namespace Haru.DataSheets.Editor.Generation
 {
     /// <summary>
     /// Serializable binding between a spreadsheet column header and a target serialized C# field name.
@@ -116,7 +116,7 @@ namespace ScriptableDataToolkit.Editor.Generation
                     ns.StartsWith("UnityEngine", StringComparison.Ordinal) ||
                     ns.StartsWith("Unity.", StringComparison.Ordinal) ||
                     ns.StartsWith("TMPro", StringComparison.Ordinal) ||
-                    ns.StartsWith("ScriptableDataToolkit.Editor", StringComparison.Ordinal))
+                    ns.StartsWith("Haru.DataSheets.Editor", StringComparison.Ordinal))
                     continue;
 
                 result.Add(type);

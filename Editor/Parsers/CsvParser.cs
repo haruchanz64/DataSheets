@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.IO;
 using System.Text;
 
-namespace ScriptableDataToolkit.Editor.Parsers
+namespace Haru.DataSheets.Editor.Parsers
 {
     /// <summary>
     /// RFC 4180 compliant CSV/TSV parser with delimiter auto-detection,
