@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Text;
-using Haru.DataSheets.Editor.Parsers;
+using DataSheets.Editor.Parsers;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Editor.Generation
+namespace DataSheets.Editor.Generation
 {
     /// <summary>
     /// Specification for a single C# field emitted by <see cref="ScriptableObjectCodeGenerator"/>.
@@ -156,7 +156,7 @@ namespace Haru.DataSheets.Editor.Generation
                 sb.AppendLine("using System.Collections.Generic;");
             sb.AppendLine("using UnityEngine;");
             if (needsAttributes)
-                sb.AppendLine("using Haru.DataSheets.Attributes;");
+                sb.AppendLine("using DataSheets.Attributes;");
             sb.AppendLine();
 
             if (hasNamespace)

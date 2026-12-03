@@ -2,10 +2,10 @@ using System.Collections.Generic;
 using System.IO;
 using System.IO.Compression;
 using System.Text;
-using Haru.DataSheets.Editor.Parsers;
+using DataSheets.Editor.Parsers;
 using NUnit.Framework;
 
-namespace Haru.DataSheets.Tests
+namespace DataSheets.Tests
 {
     public sealed class XlsxParserTests
     {

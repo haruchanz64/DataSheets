@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace Haru.DataSheets.Editor.Batch
+namespace DataSheets.Editor.Batch
 {
     /// <summary>
     /// Pairs a <see cref="ScriptableObject"/> instance with its <see cref="UnityEditor.SerializedObject"/> handle and editor UI metadata.

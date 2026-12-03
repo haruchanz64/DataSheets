@@ -2,7 +2,7 @@ using System;
 using System.IO;
 using System.Text;
 
-namespace Haru.DataSheets.Editor.Batch
+namespace DataSheets.Editor.Batch
 {
     /// <summary>
     /// Shared naming, templating, batch-rename, and filename sanitization utilities for both batch operations and spreadsheet imports.

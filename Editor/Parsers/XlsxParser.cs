@@ -6,7 +6,7 @@ using System.IO.Compression;
 using System.Text;
 using System.Xml.Linq;
 
-namespace Haru.DataSheets.Editor.Parsers
+namespace DataSheets.Editor.Parsers
 {
     /// <summary>
     /// Zero-dependency pure C# XLSX (OpenXML) parser using ZipArchive and XDocument.

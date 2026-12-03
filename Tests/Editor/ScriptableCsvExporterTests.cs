@@ -1,14 +1,14 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using Haru.DataSheets.Editor.Export;
-using Haru.DataSheets.Editor.Generation;
-using Haru.DataSheets.Editor.Parsers;
+using DataSheets.Editor.Export;
+using DataSheets.Editor.Generation;
+using DataSheets.Editor.Parsers;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Tests
+namespace DataSheets.Tests
 {
     public sealed class ScriptableCsvExporterTests
     {

@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using Haru.DataSheets.Attributes;
+using DataSheets.Attributes;
 using UnityEngine;
 
-namespace Haru.DataSheets.Tests
+namespace DataSheets.Tests
 {
     public enum TestRarity
     {

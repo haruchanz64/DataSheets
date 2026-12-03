@@ -1,11 +1,11 @@
 {
-  "name": "Haru.DataSheets.Editor.Tests",
-  "rootNamespace": "Haru.DataSheets.Tests",
+  "name": "DataSheets.Editor.Tests",
+  "rootNamespace": "DataSheets.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "Haru.DataSheets.Runtime",
-    "Haru.DataSheets.Editor"
+    "DataSheets.Runtime",
+    "DataSheets.Editor"
   ],
   "includePlatforms": [
     "Editor"

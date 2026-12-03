@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using Haru.DataSheets.Attributes;
+using DataSheets.Attributes;
 using UnityEngine;
 
-namespace Haru.DataSheets.Samples
+namespace DataSheets.Samples
 {
     /// <summary>
     /// Sample item rarity tiers demonstrating case-insensitive enum conversion from spreadsheet cells.

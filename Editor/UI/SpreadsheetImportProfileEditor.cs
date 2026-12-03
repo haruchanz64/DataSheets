@@ -1,9 +1,9 @@
-using Haru.DataSheets.Editor.Generation;
-using Haru.DataSheets.Editor.Profiles;
+using DataSheets.Editor.Generation;
+using DataSheets.Editor.Profiles;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Editor.UI
+namespace DataSheets.Editor.UI
 {
     /// <summary>
     /// Custom Inspector for <see cref="SpreadsheetImportProfile"/> adding one-click import execution, Data Workbench launch, and inline summary reporting.
@@ -28,7 +28,7 @@ namespace Haru.DataSheets.Editor.UI
                 if (GUILayout.Button("Import Now", GUILayout.Height(28f)))
                 {
                     _lastReport = profile.ExecuteImport();
-                    Debug.Log($"[Haru.DataSheets] Profile '{profile.name}': {_lastReport.GetSummaryLine()}");
+                    Debug.Log($"[DataSheets] Profile '{profile.name}': {_lastReport.GetSummaryLine()}");
                 }
 
                 if (GUILayout.Button("Open in Data Workbench", GUILayout.Height(28f)))

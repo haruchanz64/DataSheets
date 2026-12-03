@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace Haru.DataSheets.Editor.Batch
+namespace DataSheets.Editor.Batch
 {
     /// <summary>
     /// Exports in-memory or cloned <see cref="ScriptableWrapper"/> entries as Unity <c>.asset</c> files inside the project.
@@ -20,13 +20,13 @@ namespace Haru.DataSheets.Editor.Batch
         {
             if (items == null || items.Count == 0)
             {
-                Debug.LogWarning("[Haru.DataSheets] No ScriptableObject entries to export.");
+                Debug.LogWarning("[DataSheets] No ScriptableObject entries to export.");
                 return 0;
             }
 
             if (string.IsNullOrWhiteSpace(targetFolder) || !AssetDatabase.IsValidFolder(targetFolder))
             {
-                Debug.LogError($"[Haru.DataSheets] Invalid target folder: '{targetFolder}'. Please select an existing folder inside Assets.");
+                Debug.LogError($"[DataSheets] Invalid target folder: '{targetFolder}'. Please select an existing folder inside Assets.");
                 return 0;
             }
 
@@ -67,7 +67,7 @@ namespace Haru.DataSheets.Editor.Batch
             {
                 AssetDatabase.SaveAssets();
                 AssetDatabase.Refresh();
-                Debug.Log($"[Haru.DataSheets] Exported {exportedCount} ScriptableObject asset(s) to '{normalizedFolder}'.");
+                Debug.Log($"[DataSheets] Exported {exportedCount} ScriptableObject asset(s) to '{normalizedFolder}'.");
             }
 
             return exportedCount;

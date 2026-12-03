@@ -1,13 +1,13 @@
 using System.Collections.Generic;
-using Haru.DataSheets.Attributes;
-using Haru.DataSheets.Editor.Conversion;
-using Haru.DataSheets.Editor.Generation;
-using Haru.DataSheets.Editor.Parsers;
+using DataSheets.Attributes;
+using DataSheets.Editor.Conversion;
+using DataSheets.Editor.Generation;
+using DataSheets.Editor.Parsers;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Tests
+namespace DataSheets.Tests
 {
     public sealed class ValueConverterAndGeneratorTests
     {
@@ -163,7 +163,7 @@ namespace Haru.DataSheets.Tests
                 Fields = specs
             });
 
-            StringAssert.Contains("using Haru.DataSheets.Attributes;", code);
+            StringAssert.Contains("using DataSheets.Attributes;", code);
             StringAssert.Contains("public class WeaponData : ScriptableObject", code);
             StringAssert.Contains("public class WeaponDataDatabase : ScriptableObject", code);
             StringAssert.Contains("[SpreadsheetColumn(\"Attack Power\")]", code);

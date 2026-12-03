@@ -1,12 +1,12 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using Haru.DataSheets.Editor.Generation;
-using Haru.DataSheets.Editor.Parsers;
+using DataSheets.Editor.Generation;
+using DataSheets.Editor.Parsers;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Editor.Profiles
+namespace DataSheets.Editor.Profiles
 {
     /// <summary>
     /// Reusable <see cref="ScriptableObject"/> asset storing a complete spreadsheet import configuration (source file, parse options, target type, output mode, and column mappings).

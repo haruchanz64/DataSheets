@@ -1,12 +1,8 @@
 {
-  "name": "Haru.DataSheets.Editor",
-  "rootNamespace": "Haru.DataSheets.Editor",
-  "references": [
-    "Haru.DataSheets.Runtime"
-  ],
-  "includePlatforms": [
-    "Editor"
-  ],
+  "name": "DataSheets.Runtime",
+  "rootNamespace": "DataSheets.Runtime",
+  "references": [],
+  "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,

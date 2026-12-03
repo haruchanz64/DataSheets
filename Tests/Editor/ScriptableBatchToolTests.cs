@@ -1,11 +1,11 @@
 using System;
 using System.IO;
-using Haru.DataSheets.Editor.Batch;
+using DataSheets.Editor.Batch;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Tests
+namespace DataSheets.Tests
 {
     public sealed class ScriptableBatchToolTests
     {

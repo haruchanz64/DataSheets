@@ -5,12 +5,12 @@ using System.Globalization;
 using System.IO;
 using System.Reflection;
 using System.Text;
-using Haru.DataSheets.Editor.Batch;
-using Haru.DataSheets.Editor.Generation;
+using DataSheets.Editor.Batch;
+using DataSheets.Editor.Generation;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Editor.Export
+namespace DataSheets.Editor.Export
 {
     /// <summary>
     /// Configurable options controlling RFC 4180 CSV export from <see cref="ScriptableObject"/> assets.

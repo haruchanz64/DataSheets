@@ -2,11 +2,11 @@ using System;
 using System.Collections.Generic;
 using System.Reflection;
 using System.Text;
-using Haru.DataSheets.Attributes;
+using DataSheets.Attributes;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Editor.Generation
+namespace DataSheets.Editor.Generation
 {
     /// <summary>
     /// Serializable binding between a spreadsheet column header and a target serialized C# field name.
@@ -116,7 +116,7 @@ namespace Haru.DataSheets.Editor.Generation
                     ns.StartsWith("UnityEngine", StringComparison.Ordinal) ||
                     ns.StartsWith("Unity.", StringComparison.Ordinal) ||
                     ns.StartsWith("TMPro", StringComparison.Ordinal) ||
-                    ns.StartsWith("Haru.DataSheets.Editor", StringComparison.Ordinal))
+                    ns.StartsWith("DataSheets.Editor", StringComparison.Ordinal))
                     continue;
 
                 result.Add(type);

@@ -5,7 +5,7 @@ using System.Globalization;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.DataSheets.Editor.Conversion
+namespace DataSheets.Editor.Conversion
 {
     /// <summary>
     /// Central registry converting raw spreadsheet cell strings into CLR primitives, enums, collections, Unity structs, <see cref="UnityEngine.Object"/> assets, and custom <see cref="ICellValueConverter"/> types.
@@ -43,7 +43,7 @@ namespace Haru.DataSheets.Editor.Conversion
                 }
                 catch (Exception ex)
                 {
-                    Debug.LogWarning($"[Haru.DataSheets] Failed to instantiate custom converter '{type.FullName}': {ex.Message}");
+                    Debug.LogWarning($"[DataSheets] Failed to instantiate custom converter '{type.FullName}': {ex.Message}");
                 }
             }
         }

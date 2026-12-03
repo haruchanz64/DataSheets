@@ -5,7 +5,7 @@ using UnityEditor;
 using UnityEngine;
 using Object = UnityEngine.Object;
 
-namespace Haru.DataSheets.Editor.Batch
+namespace DataSheets.Editor.Batch
 {
     /// <summary>
     /// Summary counts returned by <see cref="ScriptableBatchOperations.ApplyChangesToExistingAssets"/>.
@@ -226,7 +226,7 @@ namespace Haru.DataSheets.Editor.Batch
                     }
                     else
                     {
-                        Debug.LogWarning($"[Haru.DataSheets] Could not rename '{currentPath}' to '{desiredName}': {error}");
+                        Debug.LogWarning($"[DataSheets] Could not rename '{currentPath}' to '{desiredName}': {error}");
                     }
                 }
             }

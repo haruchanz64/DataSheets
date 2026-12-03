@@ -1,17 +1,17 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using Haru.DataSheets.Editor.Batch;
-using Haru.DataSheets.Editor.Export;
-using Haru.DataSheets.Editor.Generation;
-using Haru.DataSheets.Editor.Parsers;
-using Haru.DataSheets.Editor.Profiles;
+using DataSheets.Editor.Batch;
+using DataSheets.Editor.Export;
+using DataSheets.Editor.Generation;
+using DataSheets.Editor.Parsers;
+using DataSheets.Editor.Profiles;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.DataSheets.Editor.UI
+namespace DataSheets.Editor.UI
 {
     /// <summary>
     /// Unified Unity 6 UI Toolkit workbench for Spreadsheet Import, Batch Creation, Bulk Edit &amp; Rename,
@@ -104,7 +104,7 @@ namespace Haru.DataSheets.Editor.UI
         private List<GeneratedFieldSpec> _genFields = new List<GeneratedFieldSpec>();
 
         /// <summary>
-        /// Opens or focuses the Haru.DataSheets Data Workbench editor window.
+        /// Opens or focuses the DataSheets Data Workbench editor window.
         /// </summary>
         [MenuItem("Tools/DataSheets/Data Workbench", false, 154)]
         public static void ShowWindow()
@@ -134,7 +134,7 @@ namespace Haru.DataSheets.Editor.UI
                 totalCreated += report.CreatedCount;
                 totalUpdated += report.UpdatedCount;
                 totalErrors += report.ErrorCount;
-                Debug.Log($"[Haru.DataSheets] Profile '{profile.name}': {report.GetSummaryLine()}");
+                Debug.Log($"[DataSheets] Profile '{profile.name}': {report.GetSummaryLine()}");
             }
 
             EditorUtility.DisplayDialog(
@@ -232,7 +232,7 @@ namespace Haru.DataSheets.Editor.UI
             // Header
             var header = new VisualElement();
             header.AddToClassList("sdt-header");
-            var title = new Label("Haru.DataSheets — Data Workbench");
+            var title = new Label("DataSheets — Data Workbench");
             title.AddToClassList("sdt-title");
             header.Add(title);
 
@@ -1615,7 +1615,7 @@ namespace Haru.DataSheets.Editor.UI
             {
                 BulkSaveResult result = ScriptableBatchOperations.ApplyChangesToExistingAssets(_loadedItems);
                 SetStatus($"Saved {result.SavedCount} asset(s), renamed {result.RenamedCount} asset(s).");
-                Debug.Log($"[Haru.DataSheets] Saved {result.SavedCount} asset(s), renamed {result.RenamedCount} asset(s).");
+                Debug.Log($"[DataSheets] Saved {result.SavedCount} asset(s), renamed {result.RenamedCount} asset(s).");
                 RenderLoadedList();
             }) { text = $"Save & Rename All ({_loadedItems.Count})" };
             saveBtn.AddToClassList("sdt-primary-btn");
@@ -2118,7 +2118,7 @@ namespace Haru.DataSheets.Editor.UI
             _lastImportedFolder = ScriptableObjectGenerator.NormalizeUnityFolder(_importOutputFolder);
 
             SetStatus($"Import complete — {_lastReport.GetSummaryLine()}");
-            Debug.Log($"[Haru.DataSheets] Import finished — {_lastReport.GetSummaryLine()}");
+            Debug.Log($"[DataSheets] Import finished — {_lastReport.GetSummaryLine()}");
             SelectTab(TabSpreadsheetImport);
         }
 

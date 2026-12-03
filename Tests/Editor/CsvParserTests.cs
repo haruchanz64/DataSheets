@@ -1,7 +1,7 @@
-using Haru.DataSheets.Editor.Parsers;
+using DataSheets.Editor.Parsers;
 using NUnit.Framework;
 
-namespace Haru.DataSheets.Tests
+namespace DataSheets.Tests
 {
     public sealed class CsvParserTests
     {
