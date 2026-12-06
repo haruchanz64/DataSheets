@@ -1,4 +1,4 @@
-# DataSheets
+# unity-scriptableobject-sheets
 
 Zero-dependency Unity Editor toolkit for `ScriptableObject` data workflows, combining spreadsheet importing (`.csv`, `.tsv`, `.xlsx`), batch creation, cloning, bulk editing, batch renaming, C# class generation, and SO-to-CSV round-trip export in a UI Toolkit Data Workbench.
 
@@ -23,6 +23,30 @@ Zero-dependency Unity Editor toolkit for `ScriptableObject` data workflows, comb
   - Infer C# field types directly from loaded spreadsheets and generate ready-to-use `ScriptableObject` (and optional container database) `.cs` files.
 - **Tab Handoffs**
   - Jump straight from Spreadsheet Import or Batch Create into Bulk Edit & Rename, or open an exported CSV directly in Spreadsheet Import.
+
+## Installation
+
+### Unity Package Manager (Git URL)
+
+1. Open **Window > Package Manager** in Unity 6 (`6000.0+`).
+2. Click **+** (top-left) and choose **Install package from git URL...**.
+3. Enter:
+
+```text
+https://github.com/haruchanz64/unity-scriptableobject-sheets.git
+```
+
+### Local package
+
+Add `com.haruchanz64.datasheets` to `Packages/manifest.json`:
+
+```json
+{
+  "dependencies": {
+    "com.haruchanz64.datasheets": "file:../Plugins/unity-scriptableobject-sheets"
+  }
+}
+```
 
 ## Quick Start
 
