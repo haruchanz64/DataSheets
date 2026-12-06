@@ -50,7 +50,7 @@ Add `com.haruchanz64.scriptableobject-sheets` to `Packages/manifest.json`:
 
 ## Quick Start
 
-1. Open the workbench via **Tools > DataSheets > Data Workbench** (or right-click any `.csv`, `.tsv`, `.xlsx`, `ScriptableObject` `.cs` script, or `SpreadsheetImportProfile` in Project and choose **DataSheets > Open in Data Workbench...**).
+1. Open the workbench via **Tools > ScriptableObject Sheets > Data Workbench** (or right-click any `.csv`, `.tsv`, `.xlsx`, `ScriptableObject` `.cs` script, or `SpreadsheetImportProfile` in Project and choose **DataSheets > Open in Data Workbench...**).
 2. Import the **Basic Data Workflow** sample from Unity Package Manager (`Samples~/BasicDataWorkflow`) for a ready-to-use `ItemData` class plus `Items.csv` and `Items.xlsx`.
 
 ## License
