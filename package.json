@@ -1,5 +1,5 @@
 {
-  "name": "com.haruchanz64.scriptableobject-sheets",
+  "name": "com.haruchanz64.data-sheets",
   "version": "1.0.0",
   "displayName": "DataSheets",
   "description": "Unity Editor UI Toolkit tool for importing CSV/TSV/XLSX spreadsheets into ScriptableObjects, batch creation, bulk editing, C# class generation, and CSV round-trip export.",

@@ -1,4 +1,4 @@
-# unity-scriptableobject-sheets
+# DataSheets
 
 Zero-dependency Unity Editor toolkit for `ScriptableObject` data workflows, combining spreadsheet importing (`.csv`, `.tsv`, `.xlsx`), batch creation, cloning, bulk editing, batch renaming, C# class generation, and SO-to-CSV round-trip export in a UI Toolkit Data Workbench.
 
@@ -33,17 +33,17 @@ Zero-dependency Unity Editor toolkit for `ScriptableObject` data workflows, comb
 3. Enter:
 
 ```text
-https://github.com/haruchanz64/unity-scriptableobject-sheets.git
+https://github.com/haruchanz64/DataSheets.git
 ```
 
 ### Local package
 
-Add `com.haruchanz64.scriptableobject-sheets` to `Packages/manifest.json`:
+Add `com.haruchanz64.data-sheets` to `Packages/manifest.json`:
 
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.scriptableobject-sheets": "file:../Plugins/unity-scriptableobject-sheets"
+    "com.haruchanz64.data-sheets": "file:../Plugins/DataSheets"
   }
 }
 ```
