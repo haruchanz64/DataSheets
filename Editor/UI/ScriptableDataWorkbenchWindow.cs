@@ -2294,7 +2294,7 @@ namespace DataSheets.Editor.UI
 
         private void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.datasheets/Editor/UI/ScriptableDataWorkbenchStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.scriptableobject-sheets/Editor/UI/ScriptableDataWorkbenchStyles.uss";
             StyleSheet sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
 
             if (sheet == null)

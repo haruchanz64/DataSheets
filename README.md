@@ -38,12 +38,12 @@ https://github.com/haruchanz64/unity-scriptableobject-sheets.git
 
 ### Local package
 
-Add `com.haruchanz64.datasheets` to `Packages/manifest.json`:
+Add `com.haruchanz64.scriptableobject-sheets` to `Packages/manifest.json`:
 
 ```json
 {
   "dependencies": {
-    "com.haruchanz64.datasheets": "file:../Plugins/unity-scriptableobject-sheets"
+    "com.haruchanz64.scriptableobject-sheets": "file:../Plugins/unity-scriptableobject-sheets"
   }
 }
 ```
