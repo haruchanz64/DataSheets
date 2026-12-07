@@ -2,7 +2,7 @@
 
 All notable changes to **ScriptableDataToolkit** will be documented in this file.
 
-## [1.0.0] - 2026-11-25
+## [1.0.0] - 2026-01-14
 
 ### Added
 - Initial unified Unity 6 (`6000.0`) release merging spreadsheet import (`CSV`/`TSV`/`XLSX`), batch creation, cloning, bulk editing, batch renaming, and C# `ScriptableObject` class generation.
