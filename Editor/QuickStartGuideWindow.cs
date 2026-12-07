@@ -35,7 +35,6 @@ namespace DataSheets.Editor
             }
         }
 
-        [MenuItem("Tools/ScriptableObject Sheets/Quick Start Guide", false, 156)]
         public static void OpenWindow()
         {
             var window = GetWindow<QuickStartGuideWindow>(true, "ScriptableObject Sheets — Quick Start");
