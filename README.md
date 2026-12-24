@@ -1,58 +1,53 @@
 # DataSheets
 
-Zero-dependency Unity Editor toolkit for `ScriptableObject` data workflows, combining spreadsheet importing (`.csv`, `.tsv`, `.xlsx`), batch creation, cloning, bulk editing, batch renaming, C# class generation, and SO-to-CSV round-trip export in a UI Toolkit Data Workbench.
+Unity Editor UI Toolkit tool for importing CSV, TSV, and XLSX spreadsheets into `ScriptableObject` assets, generating C# schema classes, batch-editing assets, and exporting existing assets back to CSV.
 
 ## Features
 
-- **Spreadsheet Import (`.csv`, `.tsv`, `.xlsx`)**
-  - Zero-dependency RFC 4180 CSV/TSV parser (delimiter auto-detection, quoted fields, escaped quotes, embedded newlines, UTF-8 BOM, comment rows, optional type-hint rows).
-  - Zero-dependency pure C# OpenXML `.xlsx` parser (multi-sheet workbooks, shared strings, inline strings, booleans, numbers, Excel 1900/1904 date serials, cached formulas, sparse cells).
-  - Automatic and manual column-to-field mapping with `[SpreadsheetColumn]`, `[SpreadsheetId]`, and `[SpreadsheetIgnore]` runtime attributes.
-  - Extensible `ICellValueConverter` registry (primitives, `Nullable<T>`, enums & `[Flags]`, `Vector2/3/4`, `Vector2Int/3Int`, `Color/Color32`, `DateTime`, `Guid`, `T[]`, `List<T>`, and `UnityEngine.Object` asset resolution by path, GUID, `Resources`, or `AssetDatabase`).
-  - Non-destructive `OneAssetPerRow` updates (preserving Unity GUIDs and scene/prefab references), optional orphan cleanup, and `SingleContainerAsset` database mode.
-  - Reusable `SpreadsheetImportProfile` assets with optional `AssetPostprocessor` auto-reimport on file change.
-- **Batch Create**
-  - Create 1 or N in-memory `ScriptableObject` drafts with tokenized naming (`{type}`, `{index}`, `{00}`, `{000}`, `{name}`).
-  - Edit serialized properties directly in cards, `Clone` entries, `Copy to All`, and export `.asset` files in one batch.
-- **Bulk Edit & Rename + Round-Trip CSV Export**
-  - Load existing `ScriptableObject` assets from any `Assets/` folder (with optional subfolders and live search).
-  - Batch rename via Prefix, Suffix, Find/Replace, or Pattern Renumbering.
-  - Propagate fields with `Copy to All`, ping assets, and commit edits with `Save & Rename All`.
-  - **Export Loaded to CSV...**: Export any folder or loaded set of `ScriptableObject` assets to clean RFC 4180 CSV respecting `[SpreadsheetColumn]`, `[SpreadsheetId]`, and `[SpreadsheetIgnore]` for non-destructive round-tripping.
-- **Class Generator**
-  - Infer C# field types directly from loaded spreadsheets and generate ready-to-use `ScriptableObject` (and optional container database) `.cs` files.
-- **Tab Handoffs**
-  - Jump straight from Spreadsheet Import or Batch Create into Bulk Edit & Rename, or open an exported CSV directly in Spreadsheet Import.
+- **Spreadsheet parsing (`CsvParser`, `XlsxParser`, `SpreadsheetLoader`):** Reads CSV, TSV, and XLSX files into normalized `SpreadsheetWorkbook` / `SpreadsheetSheet` models.
+- **Typed conversion (`ValueConverterRegistry`, `ICellValueConverter`):** Converts spreadsheet cells into Unity primitives, enums, and asset references with structured diagnostics (`ImportReport`).
+- **Schema codegen & import (`ScriptableObjectCodeGenerator`, `ScriptableObjectGenerator`):** Generate C# `ScriptableObject` classes from headers or import/update assets directly via `FieldMappingUtility`.
+- **Runtime attributes (`DataSheets.Runtime`):** Annotate fields with `[SpreadsheetColumn]`, `[SpreadsheetId]`, and `[SpreadsheetIgnore]`.
+- **Profiles & auto-reimport (`SpreadsheetImportProfile`, `SpreadsheetAutoReimporter`):** Persist import settings and automatically re-import assets when spreadsheets change.
+- **Batch tools & round-trip export (`ScriptableBatchOperations`, `ScriptableCsvExporter`):** Bulk rename/edit/save assets and export them back to CSV.
+
+## Requirements
+
+- Unity `6000.0` or newer
+- Zero external package dependencies
 
 ## Installation
 
 ### Unity Package Manager (Git URL)
 
-1. Open **Window > Package Manager** in Unity 6 (`6000.0+`).
-2. Click **+** (top-left) and choose **Install package from git URL...**.
-3. Enter:
-
 ```text
 https://github.com/haruchanz64/DataSheets.git
 ```
 
-### Local package
-
-Add `com.haruchanz64.data-sheets` to `Packages/manifest.json`:
+### Local package (`Packages/manifest.json`)
 
 ```json
 {
   "dependencies": {
     "com.haruchanz64.data-sheets": "file:../Plugins/DataSheets"
-  }
+  },
+  "testables": [
+    "com.haruchanz64.data-sheets"
+  ]
 }
 ```
 
-## Quick Start
+## Quick start
 
-1. Open the workbench via **Tools > ScriptableObject Sheets > Data Workbench** (or right-click any `.csv`, `.tsv`, `.xlsx`, `ScriptableObject` `.cs` script, or `SpreadsheetImportProfile` in Project and choose **DataSheets > Open in Data Workbench...**).
-2. Import the **Basic Data Workflow** sample from Unity Package Manager (`Samples~/BasicDataWorkflow`) for a ready-to-use `ItemData` class plus `Items.csv` and `Items.xlsx`.
+1. Open **Tools > ScriptableObject Sheets > Data Workbench**.
+2. Load a CSV, TSV, or XLSX file (or import the **BasicDataWorkflow** sample from Package Manager to test with `Items.csv` / `Items.xlsx` and `ItemData.cs`).
+3. Map columns to fields (or generate a new `ScriptableObject` class) and run import.
+4. Save a `SpreadsheetImportProfile` to enable **Tools > ScriptableObject Sheets > Re-import All Profiles** and automatic re-imports.
+
+## Architecture & Codebase Guide
+
+See [Documentation~/ARCHITECTURE.md](Documentation~/ARCHITECTURE.md) for the assembly layout, folder map, import/export pipeline, extension points, and test suite.
 
 ## License
 
-[MIT](LICENSE.md)
+MIT — see [LICENSE.md](LICENSE.md).
